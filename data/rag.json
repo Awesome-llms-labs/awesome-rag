@@ -1242,5 +1242,22 @@
       "frozen backbone"
     ],
     "note": ""
+  },
+  {
+    "name": "AICC Bench",
+    "vendor": "Sungguk Cha",
+    "url": "https://huggingface.co/datasets/sungguk/aicc-bench",
+    "description": "Evaluates search decisions and the timely delivery of correct spoken answers in multi-turn calls.",
+    "category": "benchmark",
+    "status": "active",
+    "verified": true,
+    "source_url": "https://arxiv.org/abs/2612.30293",
+    "verified_date": "2026-12-21",
+    "features": [
+      "Search-need F1 conditioned on prior retrieved evidence",
+      "Spoken answer accuracy at 5 and 10 seconds and at the next caller turn",
+      "Fixed-schedule and reply-contingent playback"
+    ],
+    "note": "Custom non-commercial research terms apply to the data."
   }
 ]
