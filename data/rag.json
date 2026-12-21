@@ -1242,5 +1242,22 @@
       "frozen backbone"
     ],
     "note": ""
+  },
+  {
+    "name": "NeoMundi document grounding",
+    "vendor": "NeoMundi",
+    "url": "https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding",
+    "description": "Hosted RAG response evaluation that checks claims against supplied source documents.",
+    "category": "evaluation",
+    "status": "commercial",
+    "verified": true,
+    "source_url": "https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding",
+    "verified_date": "2026-12-21",
+    "features": [
+      "Unsupported-claim identification",
+      "Supporting source passages",
+      "Synthetic replay fixtures",
+      "Requires an enabled account"
+    ]
   }
 ]
