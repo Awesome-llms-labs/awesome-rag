@@ -1293,5 +1293,23 @@
       "frozen backbone"
     ],
     "note": ""
+  },
+  {
+    "name": "Infino",
+    "vendor": "Infino (infino-ai)",
+    "url": "https://github.com/infino-ai/infino",
+    "description": "Embedded open-source retrieval library (Apache 2.0) written in Rust for full-text, vector, hybrid, and SQL search over one copy of data stored as Parquet on object storage or local disk.",
+    "category": "vector-db",
+    "status": "active",
+    "verified": true,
+    "source_url": "https://github.com/infino-ai/infino",
+    "verified_date": "2026-12-21",
+    "features": [
+      "BM25 full-text and vector search fused with reciprocal rank fusion",
+      "Search index stored inside standard Parquet files that DuckDB, pandas, and pyarrow can read",
+      "SQL over the same tables via Apache DataFusion",
+      "Python, Node.js, and Rust SDKs plus an MCP server for agents"
+    ],
+    "note": ""
   }
 ]
