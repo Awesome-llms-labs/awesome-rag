@@ -52,3 +52,7 @@ Run locally before pushing:
 ```bash
 python3 -c "import json; d=json.load(open('data/rag.json')); print(len(d), 'entries')"
 ```
+
+## Link checks
+
+PR CI checks only the links your PR adds or changes with [lychee](https://github.com/lycheeverse/lychee); those must resolve. Dead links already in the list don't block your PR: a weekly scan keeps them in a single "Dead links report" issue for maintainers.
