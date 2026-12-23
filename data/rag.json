@@ -1311,5 +1311,17 @@
       "Python, Node.js, and Rust SDKs plus an MCP server for agents"
     ],
     "note": ""
+  },
+  {
+    "name": "bocconcini",
+    "vendor": "MalgTruevero",
+    "url": "https://github.com/MalgTruevero/bocconcini_crunch",
+    "description": "Python library that sizes document chunks and budgets from a small local model's measured context window, RAM and speed instead of fixed caps.",
+    "verified": true,
+    "source_url": "https://github.com/MalgTruevero/bocconcini_crunch",
+    "verified_date": "2026-12-23",
+    "status": "active",
+    "category": "chunking",
+    "features": ["measured-window chunking", "RAM/speed-aware budgets", "loud refusal over silent truncation", "CPU-only phone testing"]
   }
 ]
