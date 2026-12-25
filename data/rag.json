@@ -1036,6 +1036,23 @@
     "note": "GitHub reports its license as NOASSERTION (unclear/custom)."
   },
   {
+    "name": "RAG Chunk Source Audit",
+    "vendor": "AI Model Start",
+    "url": "https://github.com/aimodelstart/rag-chunk-source-audit",
+    "description": "MIT-licensed offline Python CLI that checks already-exported RAG chunk spans against exact extracted text before embedding or re-indexing.",
+    "category": "chunking",
+    "status": "active",
+    "verified": true,
+    "source_url": "https://github.com/aimodelstart/rag-chunk-source-audit",
+    "verified_date": "2026-12-25",
+    "features": [
+      "Exact literal span and saved source SHA-256 validation",
+      "Code point, UTF-8 byte, and UTF-16 code-unit offsets",
+      "Union coverage, gaps and duplicate-span warnings",
+      "Standard-library Python; no model or server required"
+    ]
+  },
+  {
     "name": "SPLADE",
     "vendor": "NAVER AI Lab",
     "url": "https://github.com/naver/splade",
