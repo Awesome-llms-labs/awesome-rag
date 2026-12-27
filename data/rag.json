@@ -1311,5 +1311,24 @@
       "Python, Node.js, and Rust SDKs plus an MCP server for agents"
     ],
     "note": ""
+  },
+  {
+    "name": "Advanced Hybrid RAG",
+    "vendor": "ShashankS1011",
+    "url": "https://github.com/ShashankS1011/advanced-hybrid-rag",
+    "description": "Open source document question answering project combining BM25 and vector retrieval with reranking, page cited answers, Streamlit and FastAPI interfaces, and evaluation tooling.",
+    "category": "retrieval",
+    "status": "active",
+    "verified": true,
+    "source_url": "https://github.com/ShashankS1011/advanced-hybrid-rag",
+    "verified_date": "2026-12-27",
+    "features": [
+      "Hybrid BM25 and vector retrieval",
+      "Reranking of retrieved passages",
+      "Page cited document answers",
+      "Streamlit and FastAPI interfaces",
+      "Evaluation tooling"
+    ],
+    "note": "MIT"
   }
 ]
