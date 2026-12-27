@@ -1311,5 +1311,39 @@
       "Python, Node.js, and Rust SDKs plus an MCP server for agents"
     ],
     "note": ""
+  },
+  {
+    "name": "Correcting Mean Bias in Text Embeddings: A Refined Renormalization with Training-Free Improvements on MMTEB",
+    "vendor": "Xingyu Ren et al.",
+    "url": "https://arxiv.org/abs/2511.11041",
+    "description": "Training-free correction for the near-constant mean bias in sentence embeddings.",
+    "category": "embedding",
+    "status": "paper",
+    "verified": true,
+    "source_url": "https://arxiv.org/abs/2511.11041",
+    "verified_date": "2026-12-27",
+    "features": [
+      "R2 projects each embedding off the mean direction",
+      "Consistent classification gains across models on MMTEB",
+      "Comparison with direct mean subtraction and PCA whitening"
+    ],
+    "note": ""
+  },
+  {
+    "name": "Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models",
+    "vendor": "Haoyu Liang et al.",
+    "url": "https://arxiv.org/abs/2501.18280",
+    "description": "Study of universal suffix attacks that exploit bias in text embedding models, with training-free defenses.",
+    "category": "embedding",
+    "status": "paper",
+    "verified": true,
+    "source_url": "https://arxiv.org/abs/2501.18280",
+    "verified_date": "2026-12-27",
+    "features": [
+      "Suffixes change the similarity between text embeddings",
+      "Evaluated against safeguards on JailbreakBench",
+      "Training-free defenses correct embedding bias"
+    ],
+    "note": ""
   }
 ]
