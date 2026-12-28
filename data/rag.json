@@ -1311,5 +1311,22 @@
       "Python, Node.js, and Rust SDKs plus an MCP server for agents"
     ],
     "note": ""
+  },
+  {
+    "name": "Memora Checks",
+    "vendor": "Daniel Ramonfaur (danielfullsite)",
+    "url": "https://github.com/danielfullsite/memora-checks",
+    "description": "Open-source local SDK and CLI for comparing labeled retrieval results across versions.",
+    "category": "evaluation",
+    "status": "active",
+    "verified": true,
+    "source_url": "https://github.com/danielfullsite/memora-checks",
+    "verified_date": "2026-12-17",
+    "features": [
+      "Paired baseline/candidate comparisons",
+      "Regression and abstention checks",
+      "Python and Node.js"
+    ],
+    "note": ""
   }
 ]
