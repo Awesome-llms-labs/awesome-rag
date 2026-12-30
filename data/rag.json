@@ -1328,5 +1328,23 @@
       "Python and Node.js"
     ],
     "note": ""
+  },
+  {
+    "name": "DafTipul PDF to Markdown & RAG Extractor",
+    "vendor": "DafTipul Studio",
+    "url": "https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor",
+    "description": "Hosted tool that converts PDFs with a text layer into Markdown and retrieval chunks that retain page numbers and headings.",
+    "category": "chunking",
+    "status": "commercial",
+    "verified": true,
+    "source_url": "https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor",
+    "verified_date": "2026-12-30",
+    "features": [
+      "Markdown and plain text from digital PDFs",
+      "RAG chunks with page numbers and headings",
+      "PDF metadata and links",
+      "Apify API and MCP access"
+    ],
+    "note": ""
   }
 ]
