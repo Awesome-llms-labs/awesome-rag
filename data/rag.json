@@ -1328,5 +1328,20 @@
       "Python and Node.js"
     ],
     "note": ""
+  },
+  {
+    "name": "KB Arena",
+    "vendor": "Xavier Puspus",
+    "url": "https://github.com/xmpuspus/kb-arena",
+    "description": "Rescores saved WixQA and TechQA retrieval rankings and supports local BM25 experiments.",
+    "category": "evaluation",
+    "status": "active",
+    "features": [
+      "WixQA and TechQA ranking replay",
+      "Local BM25"
+    ],
+    "verified": true,
+    "source_url": "https://github.com/xmpuspus/kb-arena#readme",
+    "verified_date": "2026-12-30"
   }
 ]
